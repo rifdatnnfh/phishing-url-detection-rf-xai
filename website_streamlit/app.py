@@ -2,7 +2,6 @@
 URL Sentinel — Deteksi Phishing URL berbasis Random Forest + Explainable AI (SHAP)
 Aplikasi web lokal menggunakan Streamlit.
 
-Disinkronkan dengan notebook v5 (Seleksi Fitur Sebelum Ekstraksi):
 32 fitur diekstraksi -> 19 fitur hasil permutation importance dipakai model.
 
 Jalankan dengan:
